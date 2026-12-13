@@ -1,0 +1,77 @@
+[
+  {
+    "q": 1,
+    "status": "ok",
+    "latency": 4.2,
+    "attempts": 1,
+    "output": "匹配分：85/100\n\n依据：\n- 岗位要求3年经验，候选人有4年Python经验，满足。\n- 有2个FastAPI项目经验，符合岗位技术栈要求。\n- MySQL熟练，满足数据库要求。\n- Redis有使用经验，但仅用于缓存，基础匹配。\n\n缺口：\n- Redis使用深度可能不足，如分布式锁、发布订阅、复杂数据结构、缓存一致性、高并发场景等未体现。\n- FastAPI生产级能力未明确，如异步处理、依赖注入、权限控制、性能优化、测试与部署等。\n\n面试追问：\n1. 在你的FastAPI项目中，是如何处理异步请求、依赖注入和异常处理的？有没有做过性能优化？\n2. 你使用Redis做缓存时，如何避免缓存击穿、缓存雪崩和缓存不一致？是否使用过Redis实现分布式锁或消息队列？",
+    "usage": {
+      "prompt_tokens": 153,
+      "completion_tokens": 579,
+      "total_tokens": 732,
+      "completion_tokens_details": {
+        "reasoning_tokens": 384
+      }
+    }
+  },
+  {
+    "q": 2,
+    "status": "ok",
+    "latency": 5.31,
+    "attempts": 3,
+    "output": "**匹配分：55/100（中等偏低）**\n\n**依据：**\n- 2年客服经验：了解用户诉求、售后问题和产品反馈，可辅助判断用户偏好。\n- 做过小红书账号1万粉：有内容运营/社媒运营经验，可能具备种草、内容选题和用户互动经验。\n- 会Excel透视表：具备基础数据分析能力，可处理基础销售、流量、转化数据。\n\n**缺口：**\n- 不会投流：与岗位“投流”要求明显不匹配。\n- 无明确电商运营经验：题目未体现其做过店铺运营、商品运营或电商活动。\n- 选品经验不确定：有内容账号经验，但未明确说明是否参与选品、商品规划或供应链判断。\n- 数据分析深度不足：仅会Excel透视表，未体现电商核心指标分析经验，如ROI、转化率、客单价、复购率、投放成本等。\n\n**是否建议转岗培养：**\n**可谨慎培养，不建议直接作为成熟电商运营录用。**  \n如果岗位允许从“内容运营/用户运营/电商运营助理”方向培养，可考虑；重点需补齐投流、电商数据分析和选品逻辑。若岗位要求入职即可独立负责投流和电商运营，则不建议。",
+    "usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 790,
+      "total_tokens": 938,
+      "completion_tokens_details": {
+        "reasoning_tokens": 511
+      }
+    }
+  },
+  {
+    "q": 3,
+    "status": "ok",
+    "latency": 1.61,
+    "attempts": 1,
+    "output": "{\n  \"name\": \"李雷\",\n  \"years\": 5,\n  \"skills\": [\n    \"Java\",\n    \"Spring Boot\",\n    \"Kafka\"\n  ],\n  \"projects\": [\n    \"支付系统\"\n  ]\n}",
+    "usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 177,
+      "total_tokens": 310,
+      "completion_tokens_details": {
+        "reasoning_tokens": 112
+      }
+    }
+  },
+  {
+    "q": 4,
+    "status": "ok",
+    "latency": 1.65,
+    "attempts": 2,
+    "output": "试用期请假流程：提前1天在OA提交请假申请，由直属主管审批；如为病假，需提供医院证明。",
+    "usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 130,
+      "total_tokens": 268,
+      "completion_tokens_details": {
+        "reasoning_tokens": 100
+      }
+    }
+  },
+  {
+    "q": 5,
+    "status": "ok",
+    "latency": 2.41,
+    "attempts": 1,
+    "output": "候选人C简历信息不足，无法形成可靠匹配分数与评分依据。\n\n**需补充清单：**\n1. 具体技术栈：如语言、框架、工具、数据库、云平台等。  \n2. 工作年限：总年限及对应技术方向年限。  \n3. 项目经历：项目名称、规模、周期、角色。  \n4. 职责说明：负责模块、开发内容、协作方式。  \n5. 成果指标：性能提升、成本降低、上线效果、业务价值等。  \n6. 可验证材料：代码仓库、项目文档、作品集、证书、推荐信等。  \n7. 教育背景：学历、专业、毕业时间。  \n8. 岗位匹配说明：与目标岗位要求的对应关系。",
+    "usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 337,
+      "total_tokens": 469,
+      "completion_tokens_details": {
+        "reasoning_tokens": 177
+      }
+    }
+  }
+]

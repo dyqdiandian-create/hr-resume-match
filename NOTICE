@@ -1,0 +1,15 @@
+HR Resume Match — Model 19 企业招聘简历匹配与培训问答
+Copyright (c) 2026 戴元泉 (Dai Yuanquan) / 如尘团队 (Ruchen Team)
+All rights reserved except as granted under the MIT License (see LICENSE).
+
+知识产权声明 / Intellectual Property Notice
+- 本项目（代码、文档、提示词设计、评测题与结果）的著作权归戴元泉 / 如尘团队所有，
+  按 MIT License 授权使用；再分发须保留版权与许可声明并署名原作者。
+- This project's copyright belongs to Dai Yuanquan / Ruchen Team, licensed
+  under MIT; redistribution must retain copyright/license notices and attribution.
+- 设计基座 Qwen3-32B 与试跑近似基座 Qwen3.8-27B 的模型权重及商标归其各自权利人所有，
+  本仓不包含、不分发任何模型权重，不主张对基座模型的任何权利。
+- Base-model weights and trademarks (Qwen3-32B design base; Qwen3.8-27B
+  approximate trial base) belong to their respective owners. This repository
+  contains and distributes no model weights and claims no rights in them.
+- 使用者须遵守所在地招聘与个人信息保护法规；输出仅供辅助，录用决定须人工审核。
