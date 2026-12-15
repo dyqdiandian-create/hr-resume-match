@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Model 19 by 戴元泉 (Dai Yuanquan) / 如尘团队 (Ruchen Team).
-Copyright (c) 2026 戴元泉 / 如尘团队. MIT License, see LICENSE/NOTICE.
+"""Model 19 by wdd.
+Copyright (c) 2026 wdd. MIT License, see LICENSE/NOTICE.
 
 Model 19: HR resume matching & training Q&A (v0.3).
 
