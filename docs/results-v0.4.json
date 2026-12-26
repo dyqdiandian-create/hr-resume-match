@@ -1,0 +1,26 @@
+{
+  "baseline_keyword": {
+    "ndcg@10": 0.9986,
+    "recall@3": 1.0,
+    "pairwise_acc": 0.8039,
+    "queries": 6,
+    "pairs": 51
+  },
+  "hybrid_v0.4": {
+    "ndcg@10": 0.9973,
+    "recall@3": 1.0,
+    "pairwise_acc": 0.9216,
+    "queries": 6,
+    "pairs": 51
+  },
+  "fairness_counterfactual": {
+    "scores": [
+      76.92,
+      76.92,
+      76.92
+    ],
+    "max_delta": 0.0,
+    "pass": true
+  },
+  "note": "synthetic labelled set, no real resumes; semantic=char-ngram proxy offline"
+}

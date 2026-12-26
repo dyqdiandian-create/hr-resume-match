@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Model 19 by wdd.
-Copyright (c) 2026 wdd. MIT License, see LICENSE/NOTICE.
+"""Model 19 by 戴元泉 (Dai Yuanquan) / 如尘团队 (Ruchen Team).
+Copyright (c) 2026 戴元泉 / 如尘团队. MIT License, see LICENSE/NOTICE.
 
 Model 19: HR resume matching & training Q&A (v0.3).
 
@@ -19,7 +19,7 @@ Switch channel (any OpenAI-compatible endpoint, e.g. ModelScope / Bailian):
 """
 import argparse, json, os, re, sys, time, urllib.error, urllib.request
 
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 API_BASE = os.environ.get("HR_API_BASE", "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1")
 MODEL = os.environ.get("HR_MODEL", "Qwen3.8-27B")  # approximate base, see README
 API_KEY = os.environ.get("HR_API_KEY", "")
@@ -116,9 +116,16 @@ def main():
     p.add_argument("--batch", metavar="FILE", help="one query per line")
     p.add_argument("--selftest", action="store_true", help="offline checks")
     p.add_argument("--version", action="store_true")
+    p.add_argument("--rank", metavar="FILE", help="offline hybrid rank: first line job, rest candidates (v0.4, no network)")
     a = p.parse_args()
     if a.version:
         print(VERSION); return
+    if a.rank:
+        from hybrid import rank
+        lines=[l.strip() for l in open(a.rank,encoding="utf-8") if l.strip()]
+        for i,r in rank(lines[0],lines[1:]):
+            print(json.dumps({"candidate_index":i,**r},ensure_ascii=False))
+        return
     if a.selftest:
         sys.exit(0 if selftest() else 1)
     queries = []
