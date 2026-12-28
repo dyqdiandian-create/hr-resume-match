@@ -19,3 +19,8 @@
 - 防歧视、信息不足不编分、max_tokens 3000、429 等40s重试6次。
 
 作者：戴元泉 / 如尘团队。
+
+## v0.4.1 — 2026-12-28 (wdd)
+- English README with 30-second quick start, worked example output, metrics
+  table and feedback issue template; examples/rank.txt one-command demo.
+- hybrid.py: experience parser now accepts English "years/yrs" as well as 年.

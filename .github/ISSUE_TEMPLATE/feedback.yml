@@ -1,0 +1,22 @@
+name: Feedback / bug / feature
+description: Tell us how you used HR Resume Match, or report a wrong ranking
+title: "[feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [bug, wrong-ranking, feature, question]
+    validations: {required: true}
+  - type: textarea
+    id: input
+    attributes:
+      label: Your input (job line + candidate lines)
+      description: Paste the exact input file content. Remove real names and contact details.
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes:
+      label: Output you got / what you expected
+    validations: {required: true}

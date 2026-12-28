@@ -54,7 +54,7 @@ def cosine(a,b):
     dot=sum(va[k]*vb.get(k,0) for k in va)
     return dot/(math.sqrt(sum(v*v for v in va.values()))*math.sqrt(sum(v*v for v in vb.values()))+1e-9)
 def years(text):
-    m=re.findall(r"(\d+(?:\.\d+)?)\s*年",text); return max((float(x) for x in m),default=None)
+    m=re.findall(r"(\d+(?:\.\d+)?)\s*(?:年|years?|yrs?)",text.lower()); return max((float(x) for x in m),default=None)
 def score_pair(job,candidate):
     """Deterministic visible-factor score 0-100. LLM must not override order freely."""
     job_m,jh=mask_protected(job); cand_m,ch=mask_protected(candidate)

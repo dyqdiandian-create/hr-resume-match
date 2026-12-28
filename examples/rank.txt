@@ -1,0 +1,4 @@
+Backend engineer, 3 years Python, FastAPI, MySQL, Docker
+Candidate A: 4 years Python, two FastAPI projects, MySQL in production, Docker
+Candidate B: 2 years Java, Spring, MySQL
+Candidate C: 5 years Python, Django, PostgreSQL, Linux
